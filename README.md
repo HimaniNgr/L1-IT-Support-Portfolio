@@ -6,3 +6,4 @@ My practical learning projects and simulated troubleshooting exercises for an en
 
 - [Cisco Networking – Small Office IT Infrastructure](01-Network-Infrastructure/README.md)
 - [Ubuntu Linux – L1 IT Support Practice](02-Linux-L1-Support/README.md)
+  - [View Linux Screenshots](02-Linux-L1-Support/)
