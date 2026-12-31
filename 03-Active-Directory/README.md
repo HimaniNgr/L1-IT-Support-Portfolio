@@ -21,7 +21,7 @@ These are lab exercises, not live support tickets. Each screenshot shows the dec
 
 - Opened Emily Davis's account, used the Reset Password dialog, and ticked "User must change password at next logon".
 
-**Screenshot:** `01-password-reset.png`
+**Screenshot:** [01-password-reset.png](01-password-reset.png) 
 
 **Lesson:** A reset with a forced change at next logon means the user sets their own password, so the technician never needs to know it.
 
@@ -29,7 +29,7 @@ These are lab exercises, not live support tickets. Each screenshot shows the dec
 
 - Opened James Wilson's account. The account showed as locked out on the domain controller, so I ticked "Unlock account".
 
-**Screenshot:** `02-account-unlock.png`
+**Screenshot:** [02-account-unlock.png](02-account-unlock.png)
 
 **Lesson:** Check the lockout status before changing anything. A locked account needs an unlock, not a password reset.
 
@@ -37,7 +37,7 @@ These are lab exercises, not live support tickets. Each screenshot shows the dec
 
 - Opened Kevin Martinez's account and recorded the reason in the Description field: "disabled per HR tickets 4521".
 
-**Screenshot:** `03-disable-account.png`
+**Screenshot:** [03-disable-account.png](03-disable-account.png)
 
 **Lesson:** The description records why the account was disabled, so the next technician has the context.
 
@@ -46,7 +46,7 @@ These are lab exercises, not live support tickets. Each screenshot shows the dec
 - Created Carlos Rivera in the Sales OU with logon name `crivera`.
 - Set the job title on the Organization tab to "Sales Representative".
 
-**Screenshot:** `04-create-user.png`
+**Screenshot:** [04-create-user.png](04-create-user.png)
 
 **Lesson:** The OU a user is created in determines which policies apply, so choose it carefully.
 
@@ -55,7 +55,7 @@ These are lab exercises, not live support tickets. Each screenshot shows the dec
 - Found Brian Lee's account in the Disabled Users OU. He had left the company, and the account had been disabled for months.
 - Chose Delete and confirmed the prompt.
 
-**Screenshot:** `05-delete-user.png`
+**Screenshot:** [05-delete-user.png](05-delete-user.png)
 
 **Lesson:** Remove accounts according to the organisation's account-retention and access-management procedures. Unused accounts can be reused by an attacker, so they shouldn't stay active indefinitely.
 
@@ -64,7 +64,7 @@ These are lab exercises, not live support tickets. Each screenshot shows the dec
 - Right-clicked Sarah Thompson's disabled account in the Marketing OU and chose Enable Account.
 - Confirmed that the object was enabled.
 
-**Screenshot:** `06-enable-account.png`
+**Screenshot:** [06-enable-account.png](06-enable-account.png)
 
 **Lesson:** Check the OU as well as the account state. The account needs to be in the right department as well as enabled.
 
@@ -73,7 +73,7 @@ These are lab exercises, not live support tickets. Each screenshot shows the dec
 - Created a global security group named "Marketing Team" in the Server Academy Groups OU.
 - Added Asha Patel and Emily Davis as members.
 
-**Screenshot:** `07-security-group.png`
+**Screenshot:** [07-security-group.png](07-security-group.png)
 
 **Lesson:** Use groups rather than individual permissions, so access can be changed for a whole team at once.
 
@@ -81,7 +81,7 @@ These are lab exercises, not live support tickets. Each screenshot shows the dec
 
 - Moved WS-SALES-07 from its default location into the Workstations OU.
 
-**Screenshot:** `08-move-computer.png`
+**Screenshot:** [08-move-computer.png](08-move-computer.png)
 
 **Lesson:** Computers belong in the OU that matches their use, so the right policies apply.
 
@@ -89,7 +89,7 @@ These are lab exercises, not live support tickets. Each screenshot shows the dec
 
 - Created the Interns OU under Server Academy, with "Protect container from accidental deletion" enabled.
 
-**Screenshot:** `09-ou-protection.png`
+**Screenshot:** [09-ou-protection.png](09-ou-protection.png)
 
 **Lesson:** Protection stops the OU from being deleted by mistake. The setting has to be cleared before the OU can be removed.
 
@@ -98,7 +98,7 @@ These are lab exercises, not live support tickets. Each screenshot shows the dec
 - Created a GPO named RemoveRunMenu and set "Remove Run menu from Start Menu" to Enabled.
 - Linked the GPO to the Server Academy OU. The link shows Link Enabled: Yes.
 
-**Screenshot:** `10-gpo-link.png`
+**Screenshot:** [10-gpo-link.png](10-gpo-link.png)
 
 **Lesson:** A GPO has to be created, configured, and linked before it does anything. A GPO must be linked to an appropriate site, domain, or OU for its settings to apply.
 
@@ -110,7 +110,7 @@ These are lab exercises, not live support tickets. Each screenshot shows the dec
   - Reset account lockout counter after: 10 minutes
   - Allow Administrator account lockout: Enabled
 
-**Screenshot:** `11-account-lockout-policy.png`
+**Screenshot:** [11-account-lockout-policy.png](11-account-lockout-policy.png)
 
 **Lesson:** A lockout threshold limits password guessing. Changing one setting can change the values that depend on it, so review the whole policy.
 
@@ -119,7 +119,7 @@ These are lab exercises, not live support tickets. Each screenshot shows the dec
 - Ran `gpupdate /force` on the server. It completed successfully.
 - Ran `gpresult /r` to check the Group Policy results.
 
-**Screenshot:** `12-gpo-verification.png`
+**Screenshot:** [12-gpo-verification.png](12-gpo-verification.png)
 
 **Lesson:** Running a policy update and checking results is how you confirm a change has reached the system.
 
@@ -129,7 +129,7 @@ These are lab exercises, not live support tickets. Each screenshot shows the dec
 
 - Opened the Marketing Team group's Members tab and confirmed that Asha Patel and Emily Davis are listed.
 
-**Screenshot:** `13-group-members.png`
+**Screenshot:** [13-group-members.png](13-group-members.png)
 
 **Lesson:** Verify membership after a change, so you know the group contains the people you intended.
 
