@@ -8,3 +8,4 @@ My practical learning projects and simulated troubleshooting exercises for an en
 - [Ubuntu Linux – L1 IT Support Practice](02-Linux-L1-Support/README.md)
   - [View Linux Screenshots](02-Linux-L1-Support/)
 - [Active Directory – L1 IT Support Practice](03-Active-Directory/README.md)
+- [IT Helpdesk Ticketing Practice](IT-Helpdesk-Ticketing-Practice/README.md)  
