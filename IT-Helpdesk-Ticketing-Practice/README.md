@@ -20,3 +20,29 @@ This project contains five simulated IT Support ticket scenarios designed to pra
 - Clear communication with users
 
 **Note:** These are simulated ticket scenarios created for learning purposes, not actual ServiceNow records.
+
+## Networking & CCNA Topics Practised
+
+Studied networking concepts through Jeremy's IT Lab CCNA course and reinforced my learning through Cisco Packet Tracer exercises.
+
+### Topics Covered
+
+- OSI and TCP/IP models
+- LAN architecture and network design
+- IPv4 addressing, subnetting, VLSM and supernetting
+- ARP and MAC address tables
+- VLANs, trunking and inter-VLAN routing
+- STP and EtherChannel
+- Static routing and OSPF
+- DHCP, DNS and NAT
+- ACLs and DHCP snooping
+- Wireless and network security fundamentals
+- Network troubleshooting and connectivity verification
+
+### Practical Project
+
+**Small Office IT Infrastructure – Cisco Packet Tracer**
+
+[View Project](01-Network-Infrastructure/)
+
+*This section documents my learning and practical exercises. It does not represent a CCNA certification.*
